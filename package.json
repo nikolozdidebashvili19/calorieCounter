@@ -1,0 +1,41 @@
+{
+  "name": "img-calorie",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "dev:db": "node scripts/dev-db.mjs",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint .",
+    "test": "vitest run",
+    "data:foods": "node scripts/build-food-db.mjs"
+  },
+  "dependencies": {
+    "@google/genai": "^3.12.0",
+    "@zxing/browser": "^0.2.1",
+    "@zxing/library": "^0.23.0",
+    "bcryptjs": "^3.0.3",
+    "cloudinary": "^2.12.0",
+    "framer-motion": "^15.0.3",
+    "lucide-react": "^1.96.0",
+    "mongoose": "^9.13.6",
+    "next": "^16.5.3",
+    "next-auth": "^5.0.0-beta.32",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "recharts": "^3.11.3",
+    "server-only": "^0.0.1",
+    "swr": "^2.5.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.3.5",
+    "eslint": "^9.39.5",
+    "eslint-config-next": "^16.5.3",
+    "mongodb-memory-server": "^12.1.0",
+    "postcss": "^8.5.35",
+    "tailwindcss": "^4.3.5",
+    "vitest": "^5.1.2"
+  }
+}
